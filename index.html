@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Original — What Was Said Before It Was Changed</title>
+<meta name="description" content="The original message. Before the institutions. Before the doctrine. Before the edit.">
+<meta property="og:title" content="The Original">
+<meta property="og:description" content="What was said before it was changed.">
+<meta property="og:url" content="https://theoriginal.live">
+<meta name="theme-color" content="0a0805">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0805'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23c8941a' font-family='Georgia,serif'>O</text></svg>">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0805'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23c8941a' font-family='Georgia,serif'>O</text></svg>">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2308FQ1PK4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2308FQ1PK4');
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&display=swap');
+
+  :root {
+    --black:   #0a0805;
+    --deep:    #0f0c08;
+    --surface: #141008;
+    --border:  #2a2215;
+    --gold:    #c8941a;
+    --gold-lt: #e0a820;
+    --gold-dim:#b07820;
+    --ink:     #f0e8d8;
+    --ink-mid: #c8b898;
+    --ink-dim: #8a7a60;
+    --ink-faint:#4a3f2f;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--ink-mid);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.25rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(10,8,5,0.95), transparent);
+  }
+
+  .nav-wordmark {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 40%, rgba(200,148,26,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 100% 100% at 50% 100%, rgba(200,148,26,0.03) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 2rem;
+    animation: fadeUp 1s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(3.5rem, 10vw, 8rem);
+    font-weight: 400;
+    color: var(--ink);
+    letter-spacing: 0.08em;
+    line-height: 1.05;
+    margin-bottom: 1rem;
+    animation: fadeUp 1s 0.1s ease both;
+  }
+
+  .hero-title span {
+    color: var(--gold);
+    display: block;
+  }
+
+  .hero-rule {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.4;
+    margin: 2rem auto;
+    animation: fadeUp 1s 0.2s ease both;
+  }
+
+  .hero-sub {
+    font-size: 1.35rem;
+    font-style: italic;
+    color: var(--ink-mid);
+    max-width: 520px;
+    line-height: 1.6;
+    animation: fadeUp 1s 0.3s ease both;
+  }
+
+  .hero-cta {
+    margin-top: 3rem;
+    animation: fadeUp 1s 0.4s ease both;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--gold);
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-lt);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: transparent;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border: 1px solid var(--gold-dim);
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+    margin-left: 1rem;
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--gold);
+    color: var(--gold-lt);
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Cinzel', serif;
+    font-size: 0.55rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    animation: pulse 3s ease infinite;
+  }
+
+  /* ── ABOUT ── */
+  section {
+    padding: 6rem 2rem;
+  }
+
+  .section-inner {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 400;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+  }
+
+  .section-rule {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.4;
+    margin-bottom: 2rem;
+  }
+
+  .body-text {
+    font-size: 1.1rem;
+    color: var(--ink-mid);
+    line-height: 1.85;
+    margin-bottom: 1.5rem;
+  }
+
+  .body-text strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .pull-quote {
+    border-left: 2px solid var(--gold);
+    padding: 1rem 0 1rem 2rem;
+    margin: 2.5rem 0;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  /* ── ECOSYSTEM ── */
+  #ecosystem { background: var(--deep); }
+
+  .ecosystem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 3rem;
+  }
+
+  .eco-card {
+    background: var(--deep);
+    padding: 2rem 1.75rem;
+    text-decoration: none;
+    transition: background 0.2s;
+    display: block;
+  }
+
+  .eco-card:hover { background: var(--surface); }
+
+  .eco-card-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.58rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 0.6rem;
+  }
+
+  .eco-card-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+
+  .eco-card-desc {
+    font-size: 0.9rem;
+    color: var(--ink-dim);
+    line-height: 1.5;
+  }
+
+  /* ── SIGNUP ── */
+  #signup { background: var(--surface); }
+
+  .signup-wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .signup-form {
+    display: flex;
+    gap: 0;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .signup-form input[type="email"] {
+    flex: 1;
+    min-width: 200px;
+    background: var(--black);
+    border: 1px solid var(--border);
+    border-right: none;
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1rem;
+    padding: 0.9rem 1.25rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .signup-form input[type="email"]:focus { border-color: var(--gold); }
+  .signup-form input[type="email"]::placeholder { color: var(--ink-faint); }
+
+  .signup-form button {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 0.9rem 1.75rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+
+  .signup-form button:hover { background: var(--gold-lt); }
+
+  .signup-success {
+    display: none;
+    margin-top: 1.25rem;
+    font-style: italic;
+    color: #80c080;
+    font-size: 1rem;
+  }
+
+  .signup-note {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    color: var(--ink-faint);
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--black); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2.5rem;
+  }
+
+  .contact-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 0.5rem;
+  }
+
+  .contact-value {
+    font-size: 1rem;
+    color: var(--ink-mid);
+  }
+
+  .contact-value a {
+    color: var(--ink-mid);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .contact-value a:hover { color: var(--gold); }
+
+  /* ── SOCIAL ── */
+  .social-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--ink-dim);
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--border);
+  }
+
+  .social-link:hover {
+    color: var(--gold);
+    border-color: var(--gold-dim);
+  }
+
+  .social-link svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+    flex-shrink: 0;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--deep);
+    border-top: 1px solid var(--border);
+    padding: 3rem 2.5rem;
+  }
+
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .footer-brand {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.58rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-copy {
+    width: 100%;
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+    margin-top: 1rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    text-align: center;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── LEGAL PAGES ── */
+  .legal-page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 8rem 2rem 5rem;
+    display: none;
+  }
+
+  .legal-page h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.75rem;
+    color: var(--ink);
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+
+  .legal-page .meta {
+    font-size: 0.72rem;
+    color: var(--ink-faint);
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 2.5rem;
+  }
+
+  .legal-page h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin: 2rem 0 0.75rem;
+  }
+
+  .legal-page p {
+    font-size: 0.95rem;
+    color: var(--ink-mid);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+  }
+
+  .legal-page a { color: var(--gold); }
+
+  .back-link {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    text-decoration: none;
+    margin-bottom: 3rem;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .back-link:hover { color: var(--gold); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 0.3; }
+    50%       { opacity: 0.7; }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    nav { padding: 1rem 1.25rem; }
+    .nav-links { display: none; }
+    .hero-title { font-size: 3rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .signup-form input { border-right: 1px solid var(--border); border-bottom: none; }
+    .signup-form button { width: 100%; }
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+    .btn-ghost { margin-left: 0; margin-top: 0.75rem; display: block; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-wordmark" onclick="showMain()">The Original</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#ecosystem">Ecosystem</a></li>
+    <li><a href="#signup">Stay Informed</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- MAIN SITE -->
+<div id="main-content">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-eyebrow">theoriginal.live</div>
+    <h1 class="hero-title">
+      The<br><span>Original</span>
+    </h1>
+    <div class="hero-rule"></div>
+    <p class="hero-sub">What was said before it was changed. What was written before it was explained away.</p>
+    <div class="hero-cta">
+      <a href="#signup" class="btn-primary">Stay Informed</a>
+      <a href="#about" class="btn-ghost">Learn More</a>
+    </div>
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">About</div>
+      <h2 class="section-title">Before the Edit</h2>
+      <div class="section-rule"></div>
+      <p class="body-text">
+        Every transmission degrades. Every message, passed through enough hands, accumulates the fingerprints of those who handled it — their fears, their agendas, their need to control the outcome.
+      </p>
+      <div class="pull-quote">
+        The original message was not complicated. It was made complicated by people who needed it to be.
+      </div>
+      <p class="body-text">
+        The Original is a return to what was actually said — before the institutions formed, before the doctrine hardened, before the translation committees made their choices. <strong>Creation itself is the evidence.</strong> What is observable, repeatable, and consistent is the standard.
+      </p>
+      <p class="body-text">
+        This is not a deconstruction. It is a recovery. The tools here — scripture study, theological framework, direct inquiry — are instruments for finding what was always there, waiting to be seen without the interference.
+      </p>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM -->
+  <section id="ecosystem">
+    <div class="section-inner">
+      <div class="section-label">The Ecosystem</div>
+      <h2 class="section-title">Connected Work</h2>
+      <div class="section-rule"></div>
+      <p class="body-text">The Original is one part of a larger body of work — each piece a different entry point into the same framework.</p>
+    </div>
+    <div style="max-width:1100px;margin:0 auto;padding:0 2rem;">
+      <div class="ecosystem-grid">
+        <a href="https://www.beforeruin.app" target="_blank" rel="noopener" class="eco-card">
+          <div class="eco-card-label">Scripture Study</div>
+          <div class="eco-card-name">Before Ruin</div>
+          <div class="eco-card-desc">KJV Bible lookup and AI-assisted inquiry through First Principles. Ask the Agency.</div>
+        </a>
+        <a href="https://www.robertlangan.com" target="_blank" rel="noopener" class="eco-card">
+          <div class="eco-card-label">The Author</div>
+          <div class="eco-card-name">Robert Langan</div>
+          <div class="eco-card-desc">Research, writing, and the broader body of work behind the framework.</div>
+        </a>
+        <a href="https://whatwherewhen.ai" target="_blank" rel="noopener" class="eco-card">
+          <div class="eco-card-label">Research Tool</div>
+          <div class="eco-card-name">WhatWhereWhen</div>
+          <div class="eco-card-desc">AI-powered research and recovery. Finding what was lost and what was hidden.</div>
+        </a>
+        <a href="https://robertlangan.substack.com" target="_blank" rel="noopener" class="eco-card">
+          <div class="eco-card-label">Writing</div>
+          <div class="eco-card-name">IQuestionIt</div>
+          <div class="eco-card-desc">Essays and inquiry on substack. The questions that don't have easy answers.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP -->
+  <section id="signup">
+    <div class="signup-wrap">
+      <div class="section-label" style="text-align:center;">Stay Informed</div>
+      <h2 class="section-title">When Something Matters, You'll Know</h2>
+      <div class="section-rule" style="margin-left:auto;margin-right:auto;"></div>
+      <p class="body-text" style="text-align:center;">New content, new tools, new direction. No noise. No schedule. Only when it counts.</p>
+
+      <!-- Mailchimp Form -->
+      <form class="signup-form" action="https://robertlangan.us1.list-manage.com/subscribe/post?u=a9b49656570fa7be63ac89978&amp;id=c09f6b6a75" method="post" target="_blank" id="the-original-signup">
+        <input type="email" name="EMAIL" placeholder="your@email.com" required autocomplete="email">
+        <!-- Bot trap -->
+        <div aria-hidden="true" style="position:absolute;left:-5000px;">
+          <input type="text" name="b_a9b49656570fa7be63ac89978_c09f6b6a75" tabindex="-1" value="">
+        </div>
+        <button type="submit">Notify Me</button>
+      </form>
+      <div class="signup-success" id="signup-success">You will be the first to know.</div>
+      <p class="signup-note">No spam &nbsp;·&nbsp; Unsubscribe anytime</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Reach Out</h2>
+      <div class="section-rule"></div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:robert@robertlangan.com">robert@robertlangan.com</a></div>
+        </div>
+        <div>
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Auburn, New York, US</div>
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div style="margin-top:3rem;">
+        <div class="contact-label">Follow</div>
+        <div class="social-row">
+          <a href="https://www.youtube.com/@robertlangan" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.75 15.5V8.5l6.5 3.5-6.5 3.5z"/></svg>
+            YouTube
+          </a>
+          <a href="https://www.facebook.com/robertlangan" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            Facebook
+          </a>
+          <a href="https://www.instagram.com/robertlangan" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85 0 3.2-.01 3.58-.07 4.85-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12c0-3.2.01-3.58.07-4.85C2.38 3.86 3.9 2.31 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.7.07 7.05.01 8.33 0 8.74 0 12c0 3.26.01 3.67.07 4.95.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24c3.26 0 3.67-.01 4.95-.07 4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95 0-3.26-.01-3.67-.07-4.95-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32A6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+            Instagram
+          </a>
+          <a href="https://x.com/robertlangan" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            X
+          </a>
+          <a href="https://robertlangan.substack.com" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
+            Substack
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /main-content -->
+
+<!-- TERMS PAGE -->
+<div id="terms-page" class="legal-page">
+  <div style="max-width:720px;margin:0 auto;">
+    <a class="back-link" onclick="showMain()">← Back</a>
+    <h1>Terms of Service</h1>
+    <p class="meta">Effective March 9, 2026 · Robert Langan · Auburn, New York</p>
+    <h2>1. Agreement</h2>
+    <p>By accessing theoriginal.live you agree to these Terms. The site is operated by Robert Langan, an individual based in Auburn, New York.</p>
+    <h2>2. Content</h2>
+    <p>All content on this site — written, video, and otherwise — is the intellectual property of Robert Langan. You may not reproduce or distribute it without written permission.</p>
+    <h2>3. Email List</h2>
+    <p>By subscribing to the mailing list you consent to receive occasional communications. You may unsubscribe at any time.</p>
+    <h2>4. Disclaimer</h2>
+    <p>Content on The Original is provided for informational and reflective purposes. It does not constitute professional theological, legal, or other advice.</p>
+    <h2>5. Contact</h2>
+    <p><a href="mailto:robert@robertlangan.com">robert@robertlangan.com</a></p>
+  </div>
+</div>
+
+<!-- PRIVACY PAGE -->
+<div id="privacy-page" class="legal-page">
+  <div style="max-width:720px;margin:0 auto;">
+    <a class="back-link" onclick="showMain()">← Back</a>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective March 9, 2026 · Robert Langan · Auburn, New York</p>
+    <h2>1. What We Collect</h2>
+    <p>When you subscribe to the mailing list we collect your email address and optionally your first name. This information is managed by Mailchimp.</p>
+    <h2>2. Analytics</h2>
+    <p>This site uses Google Analytics to understand how visitors use the site. No personally identifiable information is collected through analytics.</p>
+    <h2>3. Third Parties</h2>
+    <p>We use Mailchimp for email delivery. Their privacy policy governs the handling of your email address.</p>
+    <h2>4. Your Rights</h2>
+    <p>You may request deletion of your data at any time by contacting <a href="mailto:robert@robertlangan.com">robert@robertlangan.com</a>.</p>
+    <h2>5. Contact</h2>
+    <p><a href="mailto:robert@robertlangan.com">robert@robertlangan.com</a> · Robert Langan · Auburn, New York, US</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">The Original</span>
+    <ul class="footer-links">
+      <li><a href="https://www.beforeruin.app" target="_blank">Before Ruin</a></li>
+      <li><a href="https://www.robertlangan.com" target="_blank">Robert Langan</a></li>
+      <li><a href="https://whatwherewhen.ai" target="_blank">WhatWhereWhen</a></li>
+      <li><a href="#" onclick="showPage('terms-page')">Terms</a></li>
+      <li><a href="#" onclick="showPage('privacy-page')">Privacy</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Robert Langan · Auburn, New York</p>
+  </div>
+</footer>
+
+<script>
+  function showPage(id) {
+    document.getElementById('main-content').style.display = 'none';
+    document.querySelector('footer').style.display = 'none';
+    document.getElementById('terms-page').style.display = 'none';
+    document.getElementById('privacy-page').style.display = 'none';
+    document.getElementById(id).style.display = 'block';
+    window.scrollTo(0, 0);
+  }
+
+  function showMain() {
+    document.getElementById('main-content').style.display = 'block';
+    document.querySelector('footer').style.display = 'block';
+    document.getElementById('terms-page').style.display = 'none';
+    document.getElementById('privacy-page').style.display = 'none';
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
